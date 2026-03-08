@@ -1,0 +1,9 @@
+{
+  "name": "Kho Phim",
+  "plugins": [
+    {
+      "name": "PhimMoiChill",
+      "url": "https://raw.githubusercontent.com/Shushiro-collab/phim/main/phimmoichill_plugin.js"
+    }
+  ]
+}
